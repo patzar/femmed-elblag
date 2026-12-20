@@ -1,0 +1,340 @@
+{
+  "prices": [
+    {
+      "group": "Konsultacje",
+      "items": [
+        {
+          "name": "Konsultacja lekarska, również w ciąży",
+          "price": "od 250 zł"
+        },
+        {
+          "name": "Pierwsza konsultacja lekarska",
+          "price": "od 270 zł",
+          "note": "Także po upływie 3 lat od ostatniej konsultacji."
+        },
+        {
+          "name": "Kolejna konsultacja endokrynologiczna",
+          "price": "od 270 zł"
+        },
+        {
+          "name": "Pierwsza konsultacja endokrynologiczna z ustaleniem rozpoznania",
+          "price": "od 330 zł",
+          "note": "Także po upływie 3 lat od ostatniej konsultacji."
+        },
+        {
+          "name": "Ciąża z cukrzycą lub chorobą endokrynologiczną",
+          "price": "od 350 zł",
+          "note": "Wizyta u specjalisty endokrynologii i położnictwa."
+        },
+        {
+          "name": "Konsultacja w ciąży dla pacjentki spoza FEMMED",
+          "price": "od 350 zł",
+          "note": "Dotyczy kobiet, które nie są stałymi pacjentkami gabinetu."
+        },
+        {
+          "name": "E-konsultacja ginekologiczna lub endokrynologiczna",
+          "price": "200 zł",
+          "note": "Po uzgodnieniu z lekarzem FEMMED.",
+          "url": "https://femmed.com.pl/e-konsultacja-w-dziedzinie-endokrynologii-i-ginekologii/"
+        },
+        {
+          "name": "Konsultacja pediatryczna lub neonatologiczna",
+          "price": "250–400 zł",
+          "note": "Koszt zależy od dodatkowych testów podczas wizyty.",
+          "url": "https://femmed.com.pl/kamila-balcerowicz/"
+        },
+        {
+          "name": "Konsultacja fizjoterapeutyczna i fizjoterapia",
+          "price": "200 zł",
+          "note": "Około 50 minut. Zapisy telefonicznie lub w recepcji.",
+          "url": "https://femmed.com.pl/fizjoterapia-femmed/"
+        }
+      ]
+    },
+    {
+      "group": "USG i badania prenatalne",
+      "items": [
+        {
+          "name": "USG ginekologiczne lub położnicze",
+          "price": "120 zł",
+          "note": "Wyłącznie podczas wizyty. W ciąży ta stawka dotyczy badań do 12. tygodnia i po 32. tygodniu.",
+          "url": "https://femmed.com.pl/ultrasonografia/"
+        },
+        {
+          "name": "USG prenatalne I trymestru według standardu FMF",
+          "price": "400 zł",
+          "note": "Od 11. tygodnia do 13 tygodni i 6 dni ciąży. Obejmuje indywidualną ocenę ryzyka najczęstszych nieprawidłowości chromosomalnych.",
+          "url": "https://femmed.com.pl/badania-prenatalne/"
+        },
+        {
+          "name": "USG połówkowe – ocena anatomii płodu",
+          "price": "400 zł",
+          "note": "Badanie w II lub III trymestrze ciąży."
+        },
+        {
+          "name": "USG położnicze z oceną dopplerowską",
+          "price": "od 350 zł"
+        },
+        {
+          "name": "USG 3D/4D",
+          "price": "350 zł",
+          "note": "W ramach innego badania dopłata wynosi 170 zł do ceny podstawowej."
+        },
+        {
+          "name": "Echokardiografia płodu",
+          "price": "420 zł",
+          "note": "Konsultacyjna ocena serca płodu."
+        },
+        {
+          "name": "USG w ciąży bliźniaczej",
+          "price": "+50%",
+          "note": "Dopłata do ceny danego badania."
+        },
+        {
+          "name": "KTG (kardiotokografia)",
+          "price": "100 zł",
+          "note": "Przy zleceniu podczas wizyty 60 zł. Dla pacjentek z innych gabinetów 150 zł bez konsultacji położniczej."
+        },
+        {
+          "name": "NIFTY PRO i inne testy NIPT",
+          "price": "2000 zł",
+          "note": "Testy zlecamy pacjentkom FEMMED podczas wizyty lub po badaniach prenatalnych. Dostępne są też CF & SMA Carrier i NIFTY Rh.",
+          "url": "https://femmed.com.pl/nifty-pro/"
+        },
+        {
+          "name": "USG w kierunku endometriozy głębokiej",
+          "price": "350 zł",
+          "note": "Badanie eksperckie według protokołu IDEA.",
+          "url": "https://femmed.com.pl/usg-endometrioza-gleboka/"
+        },
+        {
+          "name": "USG tarczycy u endokrynologa",
+          "price": "110 zł",
+          "note": "Wyłącznie w trakcie konsultacji endokrynologicznej.",
+          "url": "https://femmed.com.pl/endokrynologia/"
+        },
+        {
+          "name": "USG tarczycy, jamy brzusznej lub piersi u radiologa",
+          "price": "230–250 zł",
+          "note": "USG tarczycy kosztuje 230 zł, a jamy brzusznej lub piersi po 250 zł. Ze zleceniem od lekarza FEMMED o 20 zł taniej. Obowiązują zapisy telefoniczne.",
+          "url": "https://femmed.com.pl/przygotowanie-usg-radiolog/"
+        }
+      ]
+    },
+    {
+      "group": "Diagnostyka i zabiegi",
+      "items": [
+        {
+          "name": "Cytologia tradycyjna",
+          "price": "50 zł",
+          "note": "Wyłącznie podczas wizyty."
+        },
+        {
+          "name": "Cytologia płynna (LBC)",
+          "price": "150 zł",
+          "note": "Wyłącznie podczas wizyty."
+        },
+        {
+          "name": "Kolposkopia",
+          "price": "180 zł",
+          "note": "Wyłącznie podczas wizyty.",
+          "url": "https://femmed.com.pl/kolposkopia/"
+        },
+        {
+          "name": "Sono-HSG – ocena drożności jajowodów i jamy macicy",
+          "price": "900 zł",
+          "note": "Cena zależy od zastosowanego kontrastu.",
+          "url": "https://femmed.com.pl/sono-hsg/"
+        },
+        {
+          "name": "Pobranie wycinków z szyjki macicy lub wyłyżeczkowanie jej kanału",
+          "price": "900 zł + koszty",
+          "note": "Łącznie z histopatologią i narzędziami około 1000–1200 zł. Inne zabiegi, w tym biopsję sromu i endometrium, wyceniamy indywidualnie."
+        },
+        {
+          "name": "Biopsja endometrium z oceną markerów immunohistochemicznych",
+          "price": "1300 zł",
+          "note": "Cena zależy od zakresu oznaczanych markerów IHC.",
+          "url": "https://femmed.com.pl/biopsja-endometrium/"
+        },
+        {
+          "name": "Biopsja tarczycy",
+          "price": "350 zł",
+          "note": "Cena za jeden guzek.",
+          "url": "https://femmed.com.pl/endokrynologia/"
+        },
+        {
+          "name": "Badania wirusologiczne i genetyczne w laboratorium Diagnostyka",
+          "price": "wg cennika laboratorium",
+          "note": "Materiał pobieramy podczas wizyty."
+        },
+        {
+          "name": "Pozostałe zabiegi, m.in. LEEP/LLETZ",
+          "price": "indywidualnie",
+          "note": "Cenę ustalamy podczas wizyty lub po konsultacji e-mailowej.",
+          "url": "https://femmed.com.pl/leep-lletz/"
+        }
+      ]
+    },
+    {
+      "group": "Antykoncepcja",
+      "items": [
+        {
+          "name": "Założenie wkładki miedzianej, m.in. UT380",
+          "price": "800 zł",
+          "note": "Cena obejmuje wkładkę i USG. Bez kosztu wkładki 650 zł. Wcześniejsza konsultacja jest płatna osobno."
+        },
+        {
+          "name": "Założenie wkładki Mirena lub Kyleena",
+          "price": "1500 zł",
+          "note": "Cena obejmuje wkładkę i USG. Bez kosztu wkładki 850 zł. Wcześniejsza konsultacja jest płatna osobno."
+        },
+        {
+          "name": "Założenie wkładki Levosert",
+          "price": "1400 zł",
+          "note": "Wkładkę należy wcześniej zamówić. Cena obejmuje wkładkę i USG. Bez kosztu wkładki 800 zł. Wcześniejsza konsultacja jest płatna osobno."
+        },
+        {
+          "name": "Założenie wkładki GyneFix",
+          "price": "1650 zł",
+          "note": "Cena obejmuje wkładkę i USG, zależy od kursu euro. Wcześniejsza konsultacja jest płatna osobno."
+        },
+        {
+          "name": "Usunięcie wkładki wewnątrzmacicznej",
+          "price": "160 zł",
+          "note": "Wyłącznie w trakcie wizyty ginekologicznej."
+        },
+        {
+          "name": "Założenie implantu antykoncepcyjnego Implanon",
+          "price": "1400 zł",
+          "note": "Cena obejmuje implant i jego założenie. Konsultacja jest płatna osobno.",
+          "url": "https://femmed.com.pl/implanon-implant-antykoncepcyjny/"
+        },
+        {
+          "name": "Usunięcie implantu Implanon",
+          "price": "450 zł",
+          "note": "Jeżeli implant założono w FEMMED, koszt usunięcia wynosi 350 zł."
+        }
+      ]
+    },
+    {
+      "group": "Dokumentacja badań",
+      "items": [
+        {
+          "name": "Nagranie plików na płytę DVD",
+          "price": "50–100 zł",
+          "note": "Podczas wizyty 50 zł, w innym terminie 100 zł."
+        }
+      ]
+    },
+    {
+      "group": "W recepcji bez rejestracji",
+      "items": [
+        {
+          "name": "Przedłużenie recepty dla pacjentów FEMMED",
+          "price": "55 zł",
+          "note": "Na okres do 4 miesięcy, na lek zlecony przez lekarza FEMMED. Przed zgłoszeniem zapoznaj się z zasadami wystawiania e-recept.",
+          "url": "https://femmed.com.pl/e-recepta/"
+        },
+        {
+          "name": "Wystawienie zaświadczenia dla pacjentki FEMMED",
+          "price": "80 zł"
+        },
+        {
+          "name": "Odpis lub wyciąg z dokumentacji medycznej",
+          "price": "13,47 zł",
+          "note": "Cena za stronę. Odbiór osobisty lub dostawa kurierem za dodatkową opłatą. Dokumentacji nie wysyłamy pocztą."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Jak umówić wizytę?",
+      "a": "Wybierz termin na ZnanymLekarzu albo zadzwoń pod numer 55 22 10 025 lub 696 083 222. Jeśli nie widzisz wolnych terminów, skontaktuj się z rejestracją."
+    },
+    {
+      "q": "Które wizyty wymagają kontaktu z rejestracją?",
+      "a": "Na USG piersi, tarczycy lub jamy brzusznej u radiolog Anetty Oszwy zapisz się telefonicznie. Wizytę u fizjoterapeutki Natalii Majchrzak umówisz przez telefon lub osobiście w recepcji."
+    },
+    {
+      "q": "Ile kosztuje pierwsza wizyta?",
+      "a": "Pierwsza konsultacja lekarska kosztuje od 270 zł, a endokrynologiczna od 330 zł. Po 3 latach od ostatniej konsultacji obowiązuje stawka za pierwszą wizytę. Koszt dodatkowych badań sprawdzisz w cenniku."
+    },
+    {
+      "q": "Jak mogę zapłacić?",
+      "a": "W recepcji przyjmujemy gotówkę oraz karty Visa i Mastercard. Możesz też zapłacić przelewem na konto FEMMED."
+    },
+    {
+      "q": "Czy mogę przedłużyć receptę bez umawiania wizyty?",
+      "a": "Tak, jeśli lek przepisał lekarz FEMMED. Zgłoś się do recepcji osobiście, telefonicznie lub e-mailem. Przedłużenie recepty na okres do 4 miesięcy kosztuje 55 zł.",
+      "url": "https://femmed.com.pl/e-recepta/"
+    },
+    {
+      "q": "Czy na pobranie krwi trzeba się zapisać?",
+      "a": "Punkt pobrań Diagnostyki w FEMMED działa zwykle od 8:00 do 11:00. Nie potrzebujesz zapisów ani skierowania. Za niektóre badania zlecone w FEMMED, m.in. PAPP-A i wolną β-hCG, zapłacisz w recepcji gabinetu."
+    },
+    {
+      "q": "Kto wykonuje USG prenatalne I trymestru?",
+      "a": "Lek. Dariusz Zaryjewski i lek. Joanna Bilkiewicz-Zaryjewska mają certyfikaty FMF. Badanie od 11. tygodnia do 13 tygodni i 6 dni ciąży obejmuje indywidualną ocenę ryzyka najczęstszych nieprawidłowości chromosomalnych.",
+      "url": "https://femmed.com.pl/badania-prenatalne/"
+    },
+    {
+      "q": "Czy wykonujecie USG 3D/4D?",
+      "a": "Tak. Samodzielne badanie kosztuje 350 zł. Przy innym badaniu za część 3D/4D dopłacisz 170 zł.",
+      "url": "https://femmed.com.pl/ultrasonografia/"
+    },
+    {
+      "q": "Czy w FEMMED można wykonać USG w kierunku endometriozy?",
+      "a": "Tak. Wykonujemy specjalistyczne USG w kierunku endometriozy głębokiej zgodnie z protokołem IDEA.",
+      "url": "https://femmed.com.pl/usg-endometrioza-gleboka/"
+    },
+    {
+      "q": "Czy w gabinecie przyjmuje ginekolog-endokrynolog?",
+      "a": "Tak. Lek. Joanna Bilkiewicz-Zaryjewska specjalizuje się w położnictwie i ginekologii oraz w endokrynologii. Na miejscu wykonujemy USG tarczycy i biopsję cienkoigłową.",
+      "url": "https://femmed.com.pl/endokrynologia/"
+    },
+    {
+      "q": "Gdzie znajduje się gabinet?",
+      "a": "FEMMED mieści się w Elblągu przy ul. Grobla Świętego Jerzego 5, lokal U1. Kod pocztowy to 82-300."
+    }
+  ],
+  "updates": [
+    {
+      "date": "18 sierpnia 2026",
+      "title": "Zapisy do lek. Mileny Kowalewskiej-Dulińskiej",
+      "text": "Terminy wizyt ginekologicznych są dostępne na ZnanymLekarzu.",
+      "url": "https://femmed.com.pl/dostepny-kalendarz-do-dr-mileny-kowalewskiej-dulinskiej/"
+    },
+    {
+      "date": "28 kwietnia 2026",
+      "title": "Badania prenatalne NIFTY PRO i inne testy NIPT",
+      "text": "Testy przesiewowe z krwi ciężarnej są dostępne od 10. tygodnia ciąży.",
+      "url": "https://femmed.com.pl/nifty-pro/"
+    },
+    {
+      "date": "23 marca 2026",
+      "title": "Zabieg LEEP/LLETZ w FEMMED",
+      "text": "Zmiany na szyjce macicy usuwamy w znieczuleniu miejscowym. Pobrany materiał przekazujemy do badania histopatologicznego.",
+      "url": "https://femmed.com.pl/leep-lletz/"
+    },
+    {
+      "date": "16 marca 2026",
+      "title": "Biopsja endometrium",
+      "text": "W ramach diagnostyki niepłodności można wykonać biopsję z oceną markerów CD56 i CD138.",
+      "url": "https://femmed.com.pl/biopsja-endometrium/"
+    }
+  ],
+  "priceNote": "Ceny są orientacyjne i nie stanowią oferty handlowej. Aktualną cenę potwierdzisz w recepcji. Ostateczny koszt zależy od zakresu wizyty i badań.",
+  "payments": "Możesz zapłacić gotówką, kartą Visa lub Mastercard albo przelewem.",
+  "usgNote": "Do każdego badania USG otrzymasz opis, wnioski i zdjęcia.",
+  "receptionNote": "Te sprawy załatwisz w recepcji w dniu zgłoszenia, bez umawiania wizyty.",
+  "links": {
+    "prices": "https://femmed.com.pl/cennik/",
+    "faq": "https://femmed.com.pl/faq/",
+    "news": "https://femmed.com.pl/aktualnosci/",
+    "radiologyPrep": "https://femmed.com.pl/przygotowanie-usg-radiolog/",
+    "prescriptions": "https://femmed.com.pl/e-recepta/",
+    "physiotherapy": "https://femmed.com.pl/fizjoterapia-femmed/"
+  }
+}
